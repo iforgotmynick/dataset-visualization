@@ -1,0 +1,9 @@
+{
+  "name": "dataset-visualization-e2e",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "application",
+  "sourceRoot": "apps/dataset-visualization-e2e/src",
+  "implicitDependencies": ["dataset-visualization"],
+  "// targets": "to see all targets run: nx show project dataset-visualization-e2e --web",
+  "targets": {}
+}
